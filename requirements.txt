@@ -1,0 +1,9 @@
+pandas
+matplotlib
+scikit-learn
+langchain
+langchain-huggingface
+langchain-chroma
+chromadb
+sentence-transformers
+gradio
